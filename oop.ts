@@ -1,4 +1,4 @@
-type User = {
+type Username = {
     name?: string;
     age: '20';
     email: string;
@@ -6,7 +6,7 @@ type User = {
     birthDate?: string;
 }
 
-const user: User = {
+const userName: Username = {
     name: 'Jane Doe',
     age: '20',
     email: 'janedoe20@gmail.com',
@@ -15,12 +15,12 @@ const user: User = {
         }
 };
 
-console.log(user.name);
-console.log(user.age);
-console.log(user.email);
-user.greeting();
+console.log(userName.name);
+console.log(userName.age);
+console.log(userName.email);
+userName.greeting();
 
-user.birthDate = '2000-12-12';
+userName.birthDate = '2000-12-12';
 
 const userPRofile: any = {};
 console.log(userPRofile.name?.age?.lastName)
